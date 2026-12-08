@@ -21,7 +21,7 @@ I'm learning to build clean, responsive web interfaces — one project at a time
 - Database Project — coming soon
 
   ## Github Stats
-![Nicolly's GitHub stats](https://github-readme-stats.vercel.app/api?username=nicollyalbuquerque&show_icons=true&theme=default)
+![Nicolly's GitHub stats](https://github-stats-extended.vercel.app/api?username=nicollyalbuquerque&show_icons=true&theme=default)
 
 ## Connect with me
 [![Instagram](https://img.shields.io/badge/Instagram-nicollyalbuquerrque-1E3A5F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nicollyalbuquerrque/)
