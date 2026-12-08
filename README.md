@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Nicolly Albuquerque 👋
 
-<!--
-**nicollyalbuquerque/nicollyalbuquerque** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems Analysis and Development student · front-end developer in training
 
-Here are some ideas to get you started:
+I'm learning to build clean, responsive web interfaces — one project at a time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- 🎓 Systems Analysis and Development (ADS) student
+- 💻 Focused on front-end development
+- 🌱 Currently learning HTML, CSS and JavaScript
+- 🗄️ Learning SQL and NoSQL databases
+- 🔐 Interested in cybersecurity
+- 🎾 Building my first project: a tennis schedule page
+
+## Technologies
+
+HTML · CSS · JavaScript · SQL · NoSQL · Git · GitHub
+
+## My Projects
+
+-  — upcoming tennis matches, players, tournaments and where to watch
+- Database Project — coming soon
+
+## Connect with me
+
+- Instagram: [@nicollyalbuquerrque](https://www.instagram.com/nicollyalbuquerrque/)
