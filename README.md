@@ -13,9 +13,8 @@ I'm learning to build clean, responsive web interfaces — one project at a time
 - 🔐 Interested in cybersecurity
 - 🎾 Building my first project: a tennis schedule page
 
-## Technologies
-
-HTML · CSS · JavaScript · SQL · NoSQL · Git · GitHub
+## Tech Stack
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,vscode,git,github&theme=light)](https://skillicons.dev)
 
 ## My Projects
 
