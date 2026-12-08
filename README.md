@@ -11,7 +11,6 @@ I'm learning to build clean, responsive web interfaces — one project at a time
 - 🌱 Currently learning HTML, CSS and JavaScript
 - 🗄️ Learning SQL and NoSQL databases
 - 🔐 Interested in cybersecurity
-- 🎾 Building my first project: a tennis schedule page
 
 ## Tech Stack
 [![My Skills](https://skillicons.dev/icons?i=js,html,css,vscode,git,github&theme=light)](https://skillicons.dev)
@@ -21,6 +20,8 @@ I'm learning to build clean, responsive web interfaces — one project at a time
 -  — upcoming tennis matches, players, tournaments and where to watch
 - Database Project — coming soon
 
-## Connect with me
+  ## Github Stats
+![Nicolly's GitHub stats](https://github-readme-stats.vercel.app/api?username=nicollyalbuquerque&show_icons=true&theme=default)
 
-- Instagram: [@nicollyalbuquerrque](https://www.instagram.com/nicollyalbuquerrque/)
+## Connect with me
+[![Instagram](https://img.shields.io/badge/Instagram-nicollyalbuquerrque-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nicollyalbuquerrque/)
